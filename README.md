@@ -389,6 +389,16 @@ Build a Blog App with Lance! This is the BEST tutorial to learn the basics of So
 
 ---
 
+### Build an AI Agent Discovery App with Hashgraph Online
+
+Learn how to build a Web3 application that discovers and interacts with AI agents using the Hedera Consensus Service. This project demonstrates how to connect to a decentralized agent registry that aggregates agents from multiple protocols including NANDA, MCP, A2A, and more.
+
+⚡️ Tech Stack: TypeScript, Hedera, AI Agents, Web3
+
+[🔗 Link to the project](https://hol.org/registry/docs)
+
+---
+
 ### Build your own web3 Twitter dApp with Solidity
 
 ![Build your own web3 Twitter dApp with Solidity](/projects/build-web3-twitter.webp)
